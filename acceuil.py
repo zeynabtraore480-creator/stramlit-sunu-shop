@@ -53,9 +53,4 @@ def show(df):
 
     st.write(" ")  # petit espace
 
-    # --- Client le plus rentable ---
-    st.subheader("Client le plus rentable")
-    client_top = df.groupby("CustomerKey")["CA"].sum().sort_values(ascending=False).head(1)
-    client_id = client_top.index[0]
-    client_ca = client_top.values[0]
-    st.metric("Client ID", client_id, f"CA total: {client_ca:,.0f} USD")
+   
